@@ -163,6 +163,11 @@
     * MongoDb: localhost:27017
     * Redis: localhost:6379
 
+    ```bash
+     NOTE: enable local certificates from Chrome:
+     * chrome://flags/
+     * enable "Allow invalid certificates for resources loaded from localhost."
+    ```
 16. Run the auth server ```dotnet run```. Homepage should show, then browse to the discovery endpoint: https://localhost:5001/.well-known/openid-configuration
 
 Your authorization server is ready, however you need to setup your client app to complete the authorization code flow.
